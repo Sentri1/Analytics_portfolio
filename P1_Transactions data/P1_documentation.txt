@@ -1,0 +1,33 @@
+Behavioral Analytics & Spend Anomaly Detection
+
+Business Problem
+
+The bank needed to identify sudden, abnormal shifts in customer spending behavior to support fraud detection, AML monitoring, and customer risk management. 
+
+Solution Approach
+
+Databricks SQL Pipeline (For now data is ingested as sample CSV files)
+Designed a multi-stage analytical pipeline to normalize, aggregate, and detect anomalies in customer transactions:
+FX Normalization: Converted multi-currency spends to INR using rate-aligned daily FX tables.
+Monthly Spend Aggregation: Calculated per-customer monthly spend and transaction counts.
+Trend Evaluation: Comparison of current vs. previous months.
+
+Severity Ranking: Prioritized customers with highest behavioral deviation.
+
+Anomaly Classification:
+Spike → >75% increase
+Drop → >50% decrease
+Normal / No Data
+
+
+Power BI Report
+
+The Power BI dashboard operationalizes the SQL output for business consumption:
+KPI Layer: Total Spend, Total Transactions, FX Impact, Avg Ticket Size.
+Transaction Mix and Location Performance and Overall Spending Behavior
+
+Expected Outcome
+
+Delivered a complete anomaly-detection framework integrating:
+✔ Databricks SQL (data engineering + detection logic)
+✔ Power BI (real-time visual risk monitoring)

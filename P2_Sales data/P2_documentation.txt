@@ -1,0 +1,38 @@
+Price Elasticity & Sales Profitability Dashboard
+
+Business Problem
+
+The retail business needed clarity on how discounts influence product sales, which products respond to price cuts, which don’t, and how these patterns affect overall profitability and returns.
+
+Solution Approach:
+Built a correlation-based elasticity measure using product sales and applied discount levels.
+Sales Normalization: Aggregated total quantity sold for each product by discount % level.
+Category Mapping: Joined product dimension for hierarchical analysis.
+
+Elasticity Calculation:
+Used Databricks CORR(discount_pct, qty_sold) to quantify direction + strength of discount impact.
+
+output logic: CORR() Correlation of sales and discount
+>0 → sells more with discount
+0 → no relationship
+<0 → discounts don’t matter
+Ranking: Ordered products by elasticity to identify high-impact SKUs.
+
+This provides a clear, data-driven basis for pricing and promotion strategy.
+
+Power BI Dashboard
+
+The dashboard integrates elasticity, returns, margins, and sales trends into a unified commercial performance view.
+	Features:
+Total Sales, Gross numbers, margins and periodic growth trend.
+Refund Analysis, Product-Level Performance, Category-Level Margin Insights
+
+Key Insights
+Discounts are effective only for Beauty & Fashion, not for Electronics → shift promotional spend accordingly.
+High elasticity + high returns indicates quality/expectation gaps in certain SKUs.
+Stable YoY spend but strong QoQ uplift implies seasonal acceleration.
+
+Outcome
+Delivered a robust price elasticity measurement system integrated with a financial performance dashboard.
+This gives product, pricing, Margin visibility and SKU-level actionability
+
